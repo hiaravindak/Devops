@@ -1,0 +1,1 @@
+Linux is widely used in DevOps for server administration.
